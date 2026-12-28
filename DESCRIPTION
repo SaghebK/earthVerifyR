@@ -1,0 +1,16 @@
+Package: earthVerifyR
+Title: Fast Climate Verification Helpers with Rcpp
+Version: 0.1.0
+Authors@R: person("Sagheb", "Kohpayeh Araghi", email = "s_koohpaeh@yahoo.com", role = c("aut", "cre"))
+Description: Lightweight R package utilities for computing verification scores
+    (Bias and RMSE) with C++ via Rcpp and supporting shared HPC deployments.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Imports:
+    Rcpp
+Suggests:
+    testthat (>= 3.0.0)
+LinkingTo:
+    Rcpp

@@ -1,0 +1,15 @@
+---
+title: "Sub-seasonal Verification Example"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Sub-seasonal Verification Example}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```r
+library(earthVerifyR)
+fc <- rnorm(100, mean = 285, sd = 2)
+obs <- rnorm(100, mean = 284.5, sd = 2)
+c(bias = bias_score(fc, obs), rmse = rmse_score(fc, obs))
+```
